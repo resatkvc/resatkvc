@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://resatkvc.github.io/"><img src="https://img.shields.io/badge/Web%20Sitesi-resatkvc.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Reşat Kavcı web sitesi" /></a>
+  <a href="https://resatkvc.github.io/"><img src="https://img.shields.io/badge/Web%20Sitem-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Reşat Kavcı web sitesi" /></a>
 </p>
 
 <p align="left"> 
