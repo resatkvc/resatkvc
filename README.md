@@ -4,6 +4,10 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Test+Automation+Engineer;Selenium+Appium+Expert;AI+Powered+QA&center=true&width=500&height=40">
 </p>
 
+<p align="center">
+  <a href="https://resatkvc.github.io/"><img src="https://img.shields.io/badge/Web%20Sitesi-resatkvc.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Reşat Kavcı web sitesi" /></a>
+</p>
+
 <p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=resatkvc&label=Profile%20views&color=0e75b6&style=flat" alt="resatkvc" />
 </p>
