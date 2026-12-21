@@ -16,6 +16,10 @@
   <a href="mailto:kavciresat@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=resatkvc&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views" />
+</p>
+
 I've spent years building test automation for web, mobile and APIs. These days I work on the next step:
 **letting AI agents explore an app, read a team's tests, and find out what those tests miss.**
 
