@@ -82,7 +82,7 @@ I've spent years building test automation for web, mobile and APIs. These days I
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=resatkvc&show_icons=true&count_private=true&hide=stars&show=prs_merged&hide_border=true&bg_color=00000000&title_color=6366F1&icon_color=8B5CF6&text_color=94A3B8&ring_color=8B5CF6" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=resatkvc&show_icons=true&count_private=true&hide_rank=true&hide=stars&show=prs_merged&hide_border=true&bg_color=00000000&title_color=6366F1&icon_color=8B5CF6&text_color=94A3B8&ring_color=8B5CF6" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com/?user=resatkvc&hide_border=true&background=00000000&ring=8B5CF6&fire=EC4899&currStreakNum=6366F1&sideNums=6366F1&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=94A3B8&stroke=6366F133" alt="Contribution streak" />
 </p>
 
